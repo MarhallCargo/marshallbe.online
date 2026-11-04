@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Marshall VPN — fast, private VPN for strict networks</title>
-<meta name="description" content="One tap to a private connection that keeps working on strict networks. No sign-up, unlimited data, 14 locations, no auto-renewal.">
+<meta name="description" content="One tap to a private connection that keeps working on strict networks. No sign-up, 14 locations, up to 5 devices, no auto-renewal.">
 <meta name="theme-color" content="#07060D">
 <link rel="canonical" href="https://marshallbe.online/">
 <link rel="alternate" hreflang="en" href="https://marshallbe.online/">
@@ -13,7 +13,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Marshall VPN">
 <meta property="og:title" content="Marshall VPN — fast, private VPN for strict networks">
-<meta property="og:description" content="One tap to a private connection that keeps working on strict networks. No sign-up, unlimited data, 14 locations, no auto-renewal.">
+<meta property="og:description" content="One tap to a private connection that keeps working on strict networks. No sign-up, 14 locations, up to 5 devices, no auto-renewal.">
 <meta property="og:url" content="https://marshallbe.online/">
 <meta property="og:image" content="https://marshallbe.online/assets/vpn/og-image.jpg">
 <meta property="og:image:width" content="1200">
@@ -156,25 +156,32 @@ background:rgba(16,14,30,.92);border:1px solid rgba(255,255,255,.12);opacity:0;p
 .feat .ic{width:42px;height:42px;padding:10px;border-radius:13px;color:var(--teal);background:rgba(43,232,190,.08);border:1px solid rgba(43,232,190,.2);margin-bottom:18px}
 .feat:nth-child(even) .ic{color:#B8AEFF;background:rgba(124,108,255,.10);border-color:rgba(124,108,255,.24)}
 /* pricing */
-.price{display:grid;grid-template-columns:1.15fr 2fr;gap:14px;align-items:stretch}
-.free{display:grid;align-content:space-between;gap:24px;padding:30px;border-radius:26px;background:radial-gradient(120% 100% at 0% 0%,rgba(43,232,190,.14),transparent 60%),var(--card);border:1px solid rgba(43,232,190,.28)}
-.free .big{font:800 44px/1 "Inter Tight",sans-serif;letter-spacing:-.03em}
-.free p{color:var(--muted);font-size:15.5px}
-.plans{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.plans{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 .plan{position:relative;display:grid;gap:4px;align-content:start;padding:24px;border-radius:var(--r);background:var(--card);border:1px solid var(--line)}
 .plan .p{font:800 38px/1.05 "Inter Tight",sans-serif;letter-spacing:-.03em}
 .plan .per{color:var(--dim);font-size:14px}
 .plan .nm{margin-top:10px;font-size:13.5px;color:var(--muted)}
+.plan .pm{margin-top:6px;font-size:13px;font-weight:600;color:#9FFFE6}
 .plan .sv{position:absolute;top:18px;right:18px;font:700 11.5px/1 Inter,sans-serif;padding:6px 9px;border-radius:8px;color:#07060D;background:var(--teal)}
 .plan.best{background:linear-gradient(var(--bg),var(--bg)) padding-box,linear-gradient(135deg,#2BE8BE,#7C6CFF) border-box;border:1px solid transparent;box-shadow:0 20px 60px rgba(124,108,255,.18)}
 .notes{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:20px;color:var(--dim);font-size:13.5px}
 .notes span{display:inline-flex;align-items:center;gap:7px}.notes .ic{width:15px;height:15px;color:var(--teal)}
-/* privacy */
-.priv{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.priv ul{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:12px}
-.priv li{display:flex;gap:11px;align-items:flex-start;color:var(--muted);font-size:15.5px;line-height:1.45}
-.priv li .ic{width:19px;height:19px;margin-top:1px}
-.priv .no .ic{color:#FF8A8A}.priv .yes .ic{color:var(--teal)}
+.notes{justify-content:center;text-align:center}
+.ways{display:grid;grid-template-columns:1fr 1.12fr;gap:16px;max-width:1000px;margin:0 auto;align-items:center}
+.way{display:grid;gap:16px;align-content:start;padding:30px;border-radius:26px;background:var(--card);border:1px solid var(--line)}
+.way h3{font-size:24px;letter-spacing:-.02em}
+.way ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.way li{display:flex;gap:11px;align-items:flex-start;color:var(--muted);font-size:15.5px;line-height:1.45}
+.way li .ic{width:19px;height:19px;margin-top:1px;color:#B8AEFF}
+.way.pro{background:linear-gradient(#0D0B18,#0D0B18) padding-box,linear-gradient(135deg,#2BE8BE,#7C6CFF) border-box;border:1px solid transparent;box-shadow:0 24px 70px rgba(124,108,255,.20)}
+.way.pro li .ic{color:var(--teal)}
+.way-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.way .tag{justify-self:start}
+.rec{font:700 10.5px/1 Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#07060D;background:var(--grad);padding:7px 10px;border-radius:8px}
+.from{font:800 36px/1 "Inter Tight",sans-serif;letter-spacing:-.03em}
+.from small{display:block;margin-top:8px;font:500 14px/1.3 Inter,sans-serif;letter-spacing:0;color:var(--dim)}
+.way .cta{justify-self:start;margin-top:4px}
+.plans-title{text-align:center;margin:56px 0 18px;color:var(--muted);font-size:15px;scroll-margin-top:90px}
 .more{display:inline-flex;align-items:center;gap:8px;margin-top:22px;color:var(--teal);font-weight:600;font-size:15px}
 .more .ic{width:16px;height:16px;transition:transform .25s}.more:hover .ic{transform:translateX(3px)}
 /* faq */
@@ -202,12 +209,12 @@ footer .bottom{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:spac
 .rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
 /* adaptive */
-@media (max-width:1020px){.locs{grid-template-columns:repeat(4,1fr)}.grid3{grid-template-columns:1fr 1fr}.price{grid-template-columns:1fr}}
+@media (max-width:1020px){.locs{grid-template-columns:repeat(4,1fr)}.grid3{grid-template-columns:1fr 1fr}.plans{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:860px){.links{display:none}
 .hero .wrap,.split{grid-template-columns:1fr}.split.rev .shot{order:0}
 .hero .copy{justify-items:center;text-align:center}.hero .lead{margin-inline:auto}.chips,.stores{justify-content:center}
 .stage{min-height:auto;padding:30px 0 10px}.pop-a{left:0}.pop-b{right:0}
-.steps{grid-template-columns:1fr}.priv{grid-template-columns:1fr}
+.steps{grid-template-columns:1fr}.ways{grid-template-columns:1fr}
 footer .wrap{grid-template-columns:1fr 1fr}footer .wrap>div:first-child{grid-column:1/-1}}
 @media (max-width:560px){body{font-size:16px}.cards.two,.grid3{grid-template-columns:1fr}.plan{padding:18px}.plan .p{font-size:29px}.plan .sv{top:12px;right:12px;font-size:10.5px}.plan .nm{font-size:12.5px}.locs{grid-template-columns:repeat(2,1fr)}
 .nav .wrap{gap:10px}.brand{letter-spacing:.16em;font-size:14px;gap:9px}.brand b{display:none}.lang{padding:8px 10px}.cta{padding:10px 14px}.eye{letter-spacing:.08em;font-size:10.5px;padding:7px 12px}.pop{padding:10px 12px}.pop-b{display:none}.store{flex:1 1 200px;justify-content:center}}
@@ -231,7 +238,7 @@ footer .wrap{grid-template-columns:1fr 1fr}footer .wrap>div:first-child{grid-col
     <h1 class="hl rv" style="--d:.06s">One tap.<br><span class="g">You’re private.</span></h1>
     <p class="lead rv" style="--d:.12s">A private, encrypted connection in one tap — that keeps working on networks where ordinary VPNs get slowed down or blocked.</p>
     <div class="rv" style="--d:.18s"><div class="stores"><a class="store" href="https://apps.apple.com/app/marshall-vpn/id6761729239" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.03-2.6 2.13-3.85 2.22-3.91-1.21-1.77-3.09-2.01-3.76-2.04-1.6-.16-3.12.94-3.93.94-.81 0-2.06-.92-3.39-.89-1.74.03-3.35 1.01-4.25 2.57-1.81 3.14-.46 7.79 1.3 10.34.86 1.25 1.89 2.65 3.23 2.6 1.3-.05 1.79-.84 3.36-.84 1.57 0 2.01.84 3.38.81 1.4-.02 2.28-1.27 3.13-2.53.99-1.45 1.39-2.86 1.42-2.93-.03-.01-2.71-1.04-2.71-4.12zM13.79 4.96c.71-.86 1.19-2.06 1.06-3.26-1.02.04-2.27.68-3 1.54-.66.76-1.24 1.98-1.08 3.15 1.14.09 2.31-.58 3.02-1.43z"/></svg><span><small>Download on the</small>App Store</span></a><a class="store" href="https://play.google.com/store/apps/details?id=com.marshallvpn.app" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#2BE8BE" d="M3.6 1.8 13.8 12 3.6 22.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1z"/><path fill="#7C6CFF" d="m17.2 8.6-3.4 3.4 3.4 3.4 3.8-2.2c.9-.5.9-1.8 0-2.4l-3.8-2.2z"/><path fill="#B9F7E9" d="M3.6 1.8c.3-.2.8-.2 1.2 0l12.4 6.8-3.4 3.4L3.6 1.8z"/><path fill="#C9C0FF" d="M13.8 12l3.4 3.4-12.4 6.8c-.4.2-.9.2-1.2 0L13.8 12z"/></svg><span><small>Get it on</small>Google Play</span></a></div></div>
-    <div class="chips rv" style="--d:.24s"><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>No account</span><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Unlimited data</span><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>14 locations</span><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>No auto-renewal</span></div>
+    <div class="chips rv" style="--d:.24s"><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>No account</span><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>14 locations</span><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Up to 5 devices</span><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>No auto-renewal</span></div>
   </div>
   <div class="stage">
     <img class="drops" src="assets/vpn/droplets.webp" alt="" width="1200" height="975" fetchpriority="high">
@@ -297,41 +304,34 @@ footer .wrap{grid-template-columns:1fr 1fr}footer .wrap>div:first-child{grid-col
     <span class="eye rv"><i></i>The app</span>
     <h2 class="hl rv">Everything you need.<br><span class="t">Nothing you don’t.</span></h2>
   </div>
-  <div class="grid3"><div class="card feat rv" style="--d:0.00s"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 12c-2-2.67-4-4-6-4a4 4 0 1 0 0 8c2 0 4-1.33 6-4Zm0 0c2 2.67 4 4 6 4a4 4 0 0 0 0-8c-2 0-4 1.33-6 4Z"/></svg><h3>Unlimited data</h3><p>No data caps. Stream, scroll and download as much as you like.</p></div><div class="card feat rv" style="--d:0.06s"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="3"/><path d="M9.5 5.5h5"/><circle cx="12" cy="13" r="3"/></svg><h3>Always in sight</h3><p>Country and connection time in the Dynamic Island and on the Lock Screen — or in the notification on Android.</p></div><div class="card feat rv" style="--d:0.12s"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="14" height="10" rx="2"/><path d="M6 18h6"/><rect x="17" y="8" width="5" height="12" rx="1.5"/></svg><h3>Up to 5 devices</h3><p>One plan, one link for the whole family. No extra accounts, no passwords.</p></div><div class="card feat rv" style="--d:0.00s"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg><h3>No auto-renewal</h3><p>Buy the time you need. Extend only when you decide.</p></div><div class="card feat rv" style="--d:0.06s"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><h3>Time under control</h3><p>A timer shows how much VPN time you have left, with reminders before it runs out.</p></div><div class="card feat rv" style="--d:0.12s"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg><h3>Six languages</h3><p>English, Русский, 中文, Deutsch, ไทย, Bahasa Indonesia</p></div></div>
+  <div class="grid3"><div class="card feat rv" style="--d:0.00s"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="m3 3 18 18"/></svg><h3>No ads with a plan</h3><p>With a plan there are no ads at all — connect and switch countries without videos.</p></div><div class="card feat rv" style="--d:0.06s"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="3"/><path d="M9.5 5.5h5"/><circle cx="12" cy="13" r="3"/></svg><h3>Always in sight</h3><p>Country and connection time in the Dynamic Island and on the Lock Screen — or in the notification on Android.</p></div><div class="card feat rv" style="--d:0.12s"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="14" height="10" rx="2"/><path d="M6 18h6"/><rect x="17" y="8" width="5" height="12" rx="1.5"/></svg><h3>Up to 5 devices</h3><p>One plan, one link for the whole family. No extra accounts, no passwords.</p></div><div class="card feat rv" style="--d:0.00s"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg><h3>No auto-renewal</h3><p>Buy the time you need. Extend only when you decide.</p></div><div class="card feat rv" style="--d:0.06s"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><h3>Time under control</h3><p>A timer shows how much VPN time you have left, with reminders before it runs out.</p></div><div class="card feat rv" style="--d:0.12s"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg><h3>Six languages</h3><p>English, Русский, 中文, Deutsch, ไทย, Bahasa Indonesia</p></div></div>
 </div></section>
 
 <section id="pricing"><div class="wrap">
   <div class="head c">
-    <span class="eye rv"><i></i>Pricing</span>
-    <h2 class="hl rv">Free with ads.<br><span class="t">Or no ads at all.</span></h2>
+    <span class="eye rv"><i></i>Plans</span>
+    <h2 class="hl rv">Choose how<br><span class="t">you connect.</span></h2>
+    <p class="lead rv">Use Marshall VPN with short videos — or take a plan and forget about ads.</p>
   </div>
-  <div class="price">
-    <div class="free rv"><div><span class="eye"><i></i>Free</span></div>
-      <div><div class="big">$0</div><p style="margin-top:12px">All 14 locations. Connect right away; when your free time runs out, a short video gives you 6 hours of VPN.</p></div>
-      <a class="more" href="#get">Get the app <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-    <div class="plans"><div class="plan rv" style="--d:0.00s"><span class="p">$2.99</span><span class="per">/ month</span><span class="nm">1 month</span></div><div class="plan rv" style="--d:0.06s"><span class="sv">Save 11%</span><span class="p">$7.99</span><span class="per">/ 3 months</span><span class="nm">3 months</span></div><div class="plan rv" style="--d:0.12s"><span class="sv">Save 44%</span><span class="p">$9.99</span><span class="per">/ 6 months</span><span class="nm">6 months · most popular</span></div><div class="plan best rv" style="--d:0.18s"><span class="sv">Save 58%</span><span class="p">$14.99</span><span class="per">/ year</span><span class="nm">12 months · best value</span></div></div>
+  <div class="ways">
+    <div class="way rv"><span class="tag">With ads</span>
+      <h3>Free with short videos</h3>
+      <ul><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m10 9 5 3-5 3z"/></svg>One short video gives you 6 hours of VPN</li>
+        <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>All 14 locations</li>
+        <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="3"/><path d="M9.5 5.5h5"/><circle cx="12" cy="13" r="3"/></svg>On this device</li>
+        <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="m3 3 18 18"/></svg>Ads in the app</li></ul></div>
+    <div class="way pro rv" style="--d:.08s"><div class="way-top"><span class="tag q">Plan</span><span class="rec">Recommended</span></div>
+      <h3>No ads, more devices</h3>
+      <div class="from">from $1.25 / month<small>with a 12-month plan</small></div>
+      <ul><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>No ads at all</li>
+        <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Connect and switch countries without videos</li>
+        <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>One link for up to 5 devices</li>
+        <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>No auto-renewal — extend when you decide</li></ul>
+      <a class="cta" href="#plans">See plans <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
   </div>
-  <div class="notes rv"><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>No ads</span><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>One link for up to 5 devices</span><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>No auto-renewal</span><span>Prices in US dollars; the app shows the price in your currency.</span></div>
-</div></section>
-
-<section id="privacy"><div class="wrap">
-  <div class="head c">
-    <span class="eye rv"><i></i>Privacy</span>
-    <h2 class="hl rv">Private <span class="t">by design.</span></h2>
-  </div>
-  <div class="priv">
-    <div class="card no rv"><h3>We don’t record</h3><ul>
-      <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>The sites and apps you use</li>
-      <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>Your DNS queries</li>
-      <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>The content of your traffic</li>
-      <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>Your IP address</li></ul></div>
-    <div class="card yes rv" style="--d:.06s"><h3>We keep only</h3><ul>
-      <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>An account ID made on your device — no name or email</li>
-      <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Your plan and when it ends</li>
-      <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Traffic totals and when you were last online</li>
-      <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>A purchase record, so each payment is credited once</li></ul></div>
-  </div>
-  <div style="text-align:center"><a class="more rv" href="https://appmarshall.com/privacy/">Read the Privacy Policy <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  <p class="plans-title rv" id="plans">Plans — one-time purchases in the App Store or Google Play</p>
+  <div class="plans"><div class="plan rv" style="--d:0.00s"><span class="p">$2.99</span><span class="per">/ month</span><span class="nm">1 month</span></div><div class="plan rv" style="--d:0.06s"><span class="sv">Save 11%</span><span class="p">$7.99</span><span class="per">/ 3 months</span><span class="pm">≈ $2.66 / month</span><span class="nm">3 months</span></div><div class="plan rv" style="--d:0.12s"><span class="sv">Save 44%</span><span class="p">$9.99</span><span class="per">/ 6 months</span><span class="pm">≈ $1.67 / month</span><span class="nm">6 months · most popular</span></div><div class="plan best rv" style="--d:0.18s"><span class="sv">Save 58%</span><span class="p">$14.99</span><span class="per">/ year</span><span class="pm">≈ $1.25 / month</span><span class="nm">12 months · best value</span></div></div>
+  <div class="notes rv"><span>Prices in US dollars; the app shows the price in your currency. Plans are bought inside the app.</span></div>
 </div></section>
 
 <section id="faq"><div class="wrap">
@@ -339,12 +339,12 @@ footer .wrap{grid-template-columns:1fr 1fr}footer .wrap>div:first-child{grid-col
     <span class="eye rv"><i></i>FAQ</span>
     <h2 class="hl rv">Questions &amp; <span class="t">answers.</span></h2>
   </div>
-  <div class="faq"><details class="rv"><summary>Is Marshall VPN free?<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Yes — it is free with ads. Connect right away; when your free time runs out, a short video gives you 6 hours of VPN. A plan removes all ads.</p></details><details class="rv"><summary>Do I need an account?<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>No. There is no account, email or password — open the app and tap the button.</p></details><details class="rv"><summary>Do you keep logs?<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>We don't record the sites you visit, your DNS queries, the content of your traffic or your IP address. For each account we keep only what the service needs: plan, expiry, traffic totals and when it was last online.</p></details><details class="rv"><summary>Why is a location red?<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>It means the server didn't answer on your current network — often because the network blocks it. The app skips it automatically and connects you to one that works.</p></details><details class="rv"><summary>How many devices can I use?<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>A plan works on up to 5 devices. In the app, tap “Add device” and open the link on the new phone or tablet.</p></details><details class="rv"><summary>Do plans renew automatically?<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>No. Plans for 1, 3, 6 or 12 months are one-time purchases in the App Store or Google Play and never renew on their own.</p></details></div>
+  <div class="faq"><details class="rv"><summary>How much does it cost?<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>A plan costs $2.99 for 1 month, $7.99 for 3 months, $9.99 for 6 months or $14.99 for a year (US prices; the app shows the price in your currency). Plans are one-time purchases with no auto-renewal. Without a plan, a short video gives you 6 hours of VPN.</p></details><details class="rv"><summary>Do I need an account?<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>No. There is no account, email or password — open the app and tap the button.</p></details><details class="rv"><summary>Why is a location red?<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>It means the server didn't answer on your current network — often because the network blocks it. The app skips it automatically and connects you to one that works.</p></details><details class="rv"><summary>How many devices can I use?<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>A plan works on up to 5 devices. In the app, tap “Add device” and open the link on the new phone or tablet.</p></details><details class="rv"><summary>Do plans renew automatically?<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>No. Plans for 1, 3, 6 or 12 months are one-time purchases in the App Store or Google Play and never renew on their own.</p></details></div>
 </div></section>
 
 <section class="final" id="get"><div class="wrap"><div class="box rv">
   <img class="fdrops" src="assets/vpn/droplets.webp" alt="" width="1200" height="975" loading="lazy">
-  <span class="eye"><i></i>Free on iOS and Android</span>
+  <span class="eye"><i></i>Available on iOS and Android</span>
   <h2 class="hl">Your connection.<br><span class="g">Your rules.</span></h2>
   <div class="stores c"><a class="store" href="https://apps.apple.com/app/marshall-vpn/id6761729239" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.03-2.6 2.13-3.85 2.22-3.91-1.21-1.77-3.09-2.01-3.76-2.04-1.6-.16-3.12.94-3.93.94-.81 0-2.06-.92-3.39-.89-1.74.03-3.35 1.01-4.25 2.57-1.81 3.14-.46 7.79 1.3 10.34.86 1.25 1.89 2.65 3.23 2.6 1.3-.05 1.79-.84 3.36-.84 1.57 0 2.01.84 3.38.81 1.4-.02 2.28-1.27 3.13-2.53.99-1.45 1.39-2.86 1.42-2.93-.03-.01-2.71-1.04-2.71-4.12zM13.79 4.96c.71-.86 1.19-2.06 1.06-3.26-1.02.04-2.27.68-3 1.54-.66.76-1.24 1.98-1.08 3.15 1.14.09 2.31-.58 3.02-1.43z"/></svg><span><small>Download on the</small>App Store</span></a><a class="store" href="https://play.google.com/store/apps/details?id=com.marshallvpn.app" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#2BE8BE" d="M3.6 1.8 13.8 12 3.6 22.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1z"/><path fill="#7C6CFF" d="m17.2 8.6-3.4 3.4 3.4 3.4 3.8-2.2c.9-.5.9-1.8 0-2.4l-3.8-2.2z"/><path fill="#B9F7E9" d="M3.6 1.8c.3-.2.8-.2 1.2 0l12.4 6.8-3.4 3.4L3.6 1.8z"/><path fill="#C9C0FF" d="M13.8 12l3.4 3.4-12.4 6.8c-.4.2-.9.2-1.2 0L13.8 12z"/></svg><span><small>Get it on</small>Google Play</span></a></div>
 </div></div></section>
